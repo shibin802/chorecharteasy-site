@@ -34,6 +34,7 @@ async function openBilling(portal) {
     const result = await api(portal ? '/api/billing/portal' : '/api/billing/subscribe', {});
     const url = new URL(result.url);
     if (url.origin !== (portal ? 'https://billing.stripe.com' : 'https://checkout.stripe.com')) throw new Error('Unable to open billing.');
+    if (!portal) globalThis.ChoreConsent?.track?.("checkout_start", { source: "pricing_subscribe" });
     location.assign(url.href);
   } catch (error) {
     status.textContent = error.message;
@@ -41,6 +42,9 @@ async function openBilling(portal) {
     billingButton.disabled = false;
   }
 }
+document.addEventListener?.("DOMContentLoaded", () => {
+  globalThis.ChoreConsent?.track?.("pricing_view", { source: "pricing_page" });
+});
 button.addEventListener('click', async () => {
   if (!ready) { await load(); return; }
   if (!signedIn) { location.assign(loginUrl('/pricing')); return; }

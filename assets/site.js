@@ -364,7 +364,9 @@
     if (!dialog.open) dialog.showModal();
     document.body.classList.add("dialog-open");
     window.ChorePrintAccess?.record("print_preview_opened", chart);
-    window.ChoreConsent?.track("print_preview_opened", { paper: chart.paper });
+    const plan = document.documentElement.classList.contains("watermark-free") ? "plus" : "free";
+    window.ChoreConsent?.track("print_preview_opened", { paper: chart.paper, plan });
+    if (plan === "free") window.ChoreConsent?.track("pricing_view", { source: "print_preview" });
   }
 
   function closePrintPreview() {
@@ -387,7 +389,8 @@
   async function printChart() {
     await window.ChorePrintAccess?.refresh();
     updatePrintSheet();
-    window.ChoreConsent?.track("print_clicked", { paper: chart.paper, starter: chart.starter, task_count: chart.tasks.length });
+    const plan = document.documentElement.classList.contains("watermark-free") ? "plus" : "free";
+    window.ChoreConsent?.track("print_clicked", { paper: chart.paper, starter: chart.starter, task_count: chart.tasks.length, plan });
     window.ChorePrintAccess?.record("print_requested", chart);
     setPrintTitle();
     window.print();

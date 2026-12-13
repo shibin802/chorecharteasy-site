@@ -16,7 +16,16 @@ async function load() {
     document.getElementById('subscription-status').textContent = me.membership.plan === 'plus' ? (me.membership.cancelAtPeriodEnd ? 'Ends ' : 'Current paid period ends ') + new Date(me.membership.expiresAt * 1000).toLocaleDateString() : 'Free prints include a watermark. Upgrade to Plus to remove it.';
     document.getElementById('billing-details').hidden = false;
     loadBilling();
-    status.textContent = new URLSearchParams(location.search).has('subscription') && me.membership.plan !== 'plus' ? 'Waiting for payment confirmation. Refresh your plan in a moment.' : '';
+    const returned = new URLSearchParams(location.search).get('subscription') === 'returned';
+    status.textContent = returned && me.membership.plan !== 'plus' ? 'Waiting for payment confirmation. Refresh your plan in a moment.' : '';
+    if (returned && me.membership.plan === 'plus') {
+      try {
+        if (sessionStorage.getItem('cce.checkout_success') !== '1') {
+          sessionStorage.setItem('cce.checkout_success', '1');
+          globalThis.ChoreConsent?.track?.('checkout_success', { source: 'stripe_return' });
+        }
+      } catch { /* Analytics must not block the account page. */ }
+    }
   } catch { status.textContent = 'Your account could not load. Please refresh to try again.'; }
 }
 document.getElementById('sign-out').addEventListener('click', async () => {

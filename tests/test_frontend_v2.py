@@ -263,9 +263,9 @@ class FrontendV2Contract(unittest.TestCase):
 
     def test_shared_assets_and_security_headers(self):
         home = self.text("index.html")
-        self.assertIn('href="/assets/site.css?v=20260919-print-action"', home)
-        self.assertIn('src="/assets/consent.js?v=20260823-consent-copy-v2"', home)
-        self.assertIn('src="/assets/site.js?v=20260919-pdf-title-v2"', home)
+        self.assertIn('href="/assets/site.css?v=20261213-print-offer"', home)
+        self.assertIn('src="/assets/consent.js?v=20261213-billing-events"', home)
+        self.assertIn('src="/assets/site.js?v=20261213-print-offer"', home)
         headers = self.text("_headers")
         self.assertIn("Content-Security-Policy:", headers)
         self.assertIn("script-src 'self' https://www.googletagmanager.com https://plausible.shipsolo.io", headers)
@@ -327,24 +327,24 @@ class FrontendV2Contract(unittest.TestCase):
         for path in ROOT.glob("*.html"):
             html = path.read_text(encoding="utf-8")
             if "/assets/site.css" in html:
-                site_css_version = "20260919-print-action" if path.name == "index.html" else "20260822-consent-bar-v1"
+                site_css_version = "20261213-print-offer" if path.name == "index.html" else "20260822-consent-bar-v1"
                 self.assertIn(f'href="/assets/site.css?v={site_css_version}"', html, path.name)
                 self.assertNotIn('href="/assets/site.css"', html, path.name)
             if "/guide.css" in html:
-                self.assertIn('href="/guide.css?v=20260822-consent-bar-v1"', html, path.name)
+                self.assertIn('href="/guide.css?v=20261213-chart-preview"', html, path.name)
                 self.assertNotIn('href="/guide.css"', html, path.name)
             if "/assets/consent.js" in html:
-                self.assertIn('src="/assets/consent.js?v=20260823-consent-copy-v2"', html, path.name)
+                self.assertIn('src="/assets/consent.js?v=20261213-billing-events"', html, path.name)
                 self.assertNotIn('src="/assets/consent.js"', html, path.name)
             if "/assets/site.js" in html:
-                site_js_version = "20260919-pdf-title-v2" if path.name == "index.html" else "20260822-ux-v1"
+                site_js_version = "20261213-print-offer" if path.name == "index.html" else "20260822-ux-v1"
                 self.assertIn(f'src="/assets/site.js?v={site_js_version}"', html, path.name)
                 self.assertNotIn('src="/assets/site.js"', html, path.name)
             if "/assets/pages/chore-randomizer.js" in html:
-                self.assertIn('src="/assets/pages/chore-randomizer.js?v=20260919-activity-v2"', html, path.name)
+                self.assertIn('src="/assets/pages/chore-randomizer.js?v=20261213-print-offer"', html, path.name)
                 self.assertNotIn('src="/assets/pages/chore-randomizer.js"', html, path.name)
             if "/assets/pages/chore-randomizer.css" in html:
-                self.assertIn('href="/assets/pages/chore-randomizer.css?v=20260728-randomizer-v1"', html, path.name)
+                self.assertIn('href="/assets/pages/chore-randomizer.css?v=20261213-print-offer"', html, path.name)
                 self.assertNotIn('href="/assets/pages/chore-randomizer.css"', html, path.name)
 
     def test_launch_legal_pages_match_current_free_product(self):
@@ -400,14 +400,11 @@ class FrontendV2Contract(unittest.TestCase):
         width, height = struct.unpack(">II", data[16:24])
         self.assertEqual((1200, 630), (width, height))
         pages = [
-            "index.html",
-            "printable-chore-chart.html",
-            "chore-randomizer.html",
-            "chores-for-3-year-olds.html",
-            "chores-for-5-year-olds.html",
-            "chore-chart-for-multiple-kids.html",
-            "morning-routine-chart-for-kids.html",
+            path.name
+            for path in ROOT.glob("*.html")
+            if "noindex" not in path.read_text(encoding="utf-8")
         ]
+        self.assertGreaterEqual(len(pages), 13)
         for page in pages:
             html = self.text(page)
             self.assertIn('property="og:image" content="https://chorecharteasy.com/assets/social/chorecharteasy-og.png"', html, page)

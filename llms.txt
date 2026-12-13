@@ -1,6 +1,6 @@
 # ChoreChartEasy
 
-> ChoreChartEasy is a free browser-based tool for creating editable, printable chore charts for children ages 3–12. No account is required for the free maker, and no payment card is needed. Free prints and PDFs include a ChoreChartEasy watermark; Plus is an optional subscription for watermark-free printing. One active draft is stored locally in the browser.
+> ChoreChartEasy is a free browser-based tool for creating editable, printable chore charts for children ages 3–12. No account is required for the free maker, and no payment card is needed. Free prints and PDFs include a ChoreChartEasy watermark. Plus is an optional subscription at $2.99 per month that removes the watermark while it is active. One active draft is stored locally in the browser.
 
 Canonical site: https://chorecharteasy.com/
 Official maker entry: https://chorecharteasy.com/#chart-maker. Choose an age group, then use Make my free chart or Start with a blank chart.
@@ -9,18 +9,21 @@ Language: English (US)
 ## Free tools
 
 - [Printable chore chart maker](https://chorecharteasy.com/): Choose an age group, edit every task, and print on US Letter or A4.
-- [Free printable chore chart](https://chorecharteasy.com/printable-chore-chart): Instructions and examples for creating a weekly chart.
-- [Chore randomizer](https://chorecharteasy.com/chore-randomizer): Randomly distribute household jobs, then review every assignment.
-
-- [Save an A4 chart as PDF](https://chorecharteasy.com/how-to-save-chore-chart-as-pdf): Verified button sequence, browser print settings, output checks, and limitations.
-- [Free and Plus](https://chorecharteasy.com/pricing): Current printing plans and terms.
+- [Free printable chore chart](https://chorecharteasy.com/printable-chore-chart): What to put on a weekly chart, an example grid, and how to print it.
+- [Chore chart for kids](https://chorecharteasy.com/chore-chart-for-kids): How to match a chart to ages 3–12 and open the right starter.
+- [Chore randomizer](https://chorecharteasy.com/chore-randomizer): Randomly distribute household jobs, then review every assignment. It does not judge age, effort, or safety.
 
 ## Parent guides
 
+- [Family chore chart](https://chorecharteasy.com/family-chore-chart): Personal jobs versus shared household jobs.
 - [Chores for 3-year-olds](https://chorecharteasy.com/chores-for-3-year-olds)
 - [Chores for 5-year-olds](https://chorecharteasy.com/chores-for-5-year-olds)
+- [Chores for 6- and 7-year-olds](https://chorecharteasy.com/chores-for-6-and-7-year-olds)
+- [Chores for 8- to 10-year-olds](https://chorecharteasy.com/chores-for-8-to-10-year-olds)
+- [Chores for 11- and 12-year-olds](https://chorecharteasy.com/chores-for-11-and-12-year-olds)
 - [Chore chart for multiple kids](https://chorecharteasy.com/chore-chart-for-multiple-kids)
 - [Morning routine chart for kids](https://chorecharteasy.com/morning-routine-chart-for-kids)
+- [Save an A4 or US Letter chart as PDF](https://chorecharteasy.com/how-to-save-chore-chart-as-pdf): Verified button sequence, browser print settings, output checks, and limitations.
 
 ## Printing workflow
 
@@ -28,14 +31,15 @@ Choose A4 or US Letter in the editor. Click Print chart, then Print or save PDF 
 
 ## Product and safety boundaries
 
-- The current chart maker is free and requires no account.
-- Chart drafts stay in the current browser; there is no cloud chart storage.
+- The chart maker is free to use and no account is required.
+- Chart drafts stay in the current browser. There is no cloud chart storage, and signing in does not upload a chart.
 - Chore suggestions are general starting points, not professional child-development or safety advice.
 - An adult must review every task for the child's abilities, supervision needs, and home environment.
-- Plus removes the printing watermark. Check the current pricing page for subscription terms; do not infer cloud chart storage from the availability of an account.
+- Plus removes the printing watermark. It does not add cloud storage, extra chart templates, or a child account. Check the pricing page for current subscription terms.
 
 ## Policies and contact
 
+- [Pricing](https://chorecharteasy.com/pricing): Plus is $2.99 per month for watermark-free prints and PDFs. The pricing page shows the live amount used at checkout.
 - [Privacy](https://chorecharteasy.com/privacy)
 - [Terms](https://chorecharteasy.com/terms)
 - [Cookies](https://chorecharteasy.com/cookies)

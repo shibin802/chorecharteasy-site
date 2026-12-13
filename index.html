@@ -22,12 +22,12 @@
   <link rel="preload" href="/assets/fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/atkinson-hyperlegible-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/assets/site.css?v=20260919-print-action">
+  <link rel="stylesheet" href="/assets/site.css?v=20261213-print-offer">
   <link rel="stylesheet" href="/assets/feedback.css?v=20260919-feedback-v4">
-  <script defer src="/assets/consent.js?v=20260823-consent-copy-v2"></script>
+  <script defer src="/assets/consent.js?v=20261213-billing-events"></script>
   <script defer src="/assets/feedback.js?v=20260919-feedback-v4"></script>
   <script defer src="/assets/print-access.js?v=20260919-paid-print"></script>
-  <script defer src="/assets/site.js?v=20260919-pdf-title-v2"></script>
+  <script defer src="/assets/site.js?v=20261213-print-offer"></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,7 +84,7 @@
           "name": "Is ChoreChartEasy free?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The ChoreChartEasy maker at chorecharteasy.com costs $0 to use without an account or payment card. Free prints and saved PDFs include a ChoreChartEasy watermark. Plus is an optional monthly subscription that removes the watermark; see the pricing page for current terms."
+            "text": "The ChoreChartEasy maker at chorecharteasy.com costs $0 to use without an account or payment card. Free prints and saved PDFs include a ChoreChartEasy watermark. Plus is $2.99 per month and removes the watermark while the subscription is active."
           }
         },
         {
@@ -172,7 +172,9 @@
       <nav class="desktop-nav" aria-label="Main navigation">
         <a href="#how-it-works">How it works</a>
         <a href="#print-examples">Print examples</a>
+        <a href="/printable-chore-chart">Printable chart</a>
         <a href="#guides">Age guides</a>
+        <a href="/chore-randomizer">Randomizer</a>
         <a href="/pricing">Pricing</a>
         <a class="button button-primary" href="#chart-maker" data-track="header">Make a chart</a>
       </nav>
@@ -185,7 +187,9 @@
           <a href="#chart-maker">Make a chart</a>
           <a href="#how-it-works">How it works</a>
           <a href="#print-examples">Print examples</a>
+          <a href="/printable-chore-chart">Printable chart</a>
           <a href="#guides">Age guides</a>
+          <a href="/chore-randomizer">Randomizer</a>
           <a href="/pricing">Pricing</a>
         </nav>
       </details>
@@ -327,7 +331,7 @@
         <div class="step-grid">
           <article class="step"><h3>Choose a starting point</h3><p>Select an age group, then choose Weekly, Morning, or Blank.</p></article>
           <article class="step"><h3>Edit every row</h3><p>Rewrite any task, change the title, and add or remove rows.</p></article>
-          <article class="step"><h3>Preview, then print</h3><p>Choose Letter or A4 in the editor. Click Print chart to preview, then Print or save PDF to open your browser’s print controls.</p></article>
+          <article class="step"><h3>Preview, then print</h3><p>Choose Letter or A4 in the editor. Click Print chart to preview, then Print or save PDF to open your browser’s print controls. <a href="/how-to-save-chore-chart-as-pdf">How to save a PDF</a>.</p></article>
         </div>
       </div>
     </section>
@@ -354,11 +358,17 @@
       <div class="wrap">
         <div class="section-head"><div><span class="kicker">Keep exploring</span><h2>Chore ideas and printable tools</h2></div><p>Choose a guide for your child’s age, your family setup, or the routine you want to print.</p></div>
         <nav class="guide-links" aria-label="Chore guides and tools">
-          <a class="guide-link" href="/how-to-save-chore-chart-as-pdf"><strong>Save a chart as PDF</strong><span>Follow the A4 and US Letter printing steps.</span></a>
           <a class="guide-link" href="/printable-chore-chart"><strong>Printable chore chart</strong><span>Edit a clean weekly chart before printing.</span></a>
+          <a class="guide-link" href="/chore-chart-for-kids"><strong>Chore chart for kids</strong><span>Choose tasks that match the age in front of you.</span></a>
+          <a class="guide-link" href="/family-chore-chart"><strong>Family chore chart</strong><span>Separate personal jobs from shared household work.</span></a>
           <a class="guide-link" href="/chores-for-3-year-olds"><strong>Chores for ages 3–4</strong><span>Small jobs with close adult help.</span></a>
           <a class="guide-link" href="/chores-for-5-year-olds"><strong>Chores for ages 5–6</strong><span>Practical routines to practice together.</span></a>
+          <a class="guide-link" href="/chores-for-6-and-7-year-olds"><strong>Chores for ages 6–7</strong><span>School-morning jobs with a short list.</span></a>
+          <a class="guide-link" href="/chores-for-8-to-10-year-olds"><strong>Chores for ages 8–10</strong><span>Jobs a child can check off alone.</span></a>
+          <a class="guide-link" href="/chores-for-11-and-12-year-olds"><strong>Chores for ages 11–12</strong><span>Real help, still with an adult standard.</span></a>
+          <a class="guide-link" href="/chore-chart-for-multiple-kids"><strong>Siblings on a chart</strong><span>Initials on one page, or one chart at a time.</span></a>
           <a class="guide-link" href="/morning-routine-chart-for-kids"><strong>Morning routine chart</strong><span>Build and print a short sequence.</span></a>
+          <a class="guide-link" href="/how-to-save-chore-chart-as-pdf"><strong>Save a chart as PDF</strong><span>Follow the A4 and US Letter printing steps.</span></a>
           <a class="guide-link" href="/chore-randomizer"><strong>Chore randomizer</strong><span>Randomly assign jobs, then review the result.</span></a>
         </nav>
       </div>
@@ -372,7 +382,7 @@
           <details><summary>Can I edit the days or add time-block columns?</summary><p>No. The chart uses fixed Monday-to-Sunday columns. You can edit the title and task text, add or remove task rows, and tick the daily checkboxes. The maker does not offer editable day columns or time-block columns.</p></details>
           <details><summary>How do I save an A4 chore chart as a PDF?</summary><p>Select A4 in the editor, click Print chart, then click Print or save PDF in the site preview. In your browser’s print controls, choose Save as PDF and inspect the saved file. Free PDFs include a watermark; Plus removes it.</p></details>
           <details><summary>Can I rearrange tasks or customize colors and fonts?</summary><p>The current maker has no drag-to-reorder control, color picker, or font selector. You can edit task text, add or remove rows, change the title, and tick the fixed weekday checkboxes. To change the order, rewrite the task text in the rows you want before ticking them.</p></details>
-          <details><summary>Is ChoreChartEasy free?</summary><p>The ChoreChartEasy maker at chorecharteasy.com costs $0 to use without an account or payment card. Free prints and saved PDFs include a ChoreChartEasy watermark. Plus is an optional monthly subscription that removes the watermark; see the pricing page for current terms.</p></details>
+          <details><summary>Is ChoreChartEasy free?</summary><p>The ChoreChartEasy maker at chorecharteasy.com costs $0 to use without an account or payment card. Free prints and saved PDFs include a ChoreChartEasy watermark. Plus is $2.99 per month and removes the watermark while the subscription is active.</p></details>
           <details><summary>Do I need an account?</summary><p>No. The free chart maker does not require an account, and children should not create one. One active draft is stored in this browser so you can return on the same device.</p></details>
           <details><summary>What ages does the chart maker support?</summary><p>The starting library covers ages 3–12 in four groups: 3–4, 5–6, 7–9, and 10–12. The suggestions are starting points, so an adult should adjust every task to the child’s abilities and home environment.</p></details>
           <details><summary>Can I print on US Letter and A4 paper?</summary><p>Yes. Preview the chart, choose US Letter or A4, and use your browser’s print controls to print or save as PDF. Check your printer’s scale and margin settings before printing.</p></details>
@@ -398,7 +408,13 @@
 
   <dialog class="dialog" id="print-dialog" aria-labelledby="print-dialog-title">
     <div class="dialog-head"><h2 id="print-dialog-title">Print preview</h2><div class="dialog-actions"><button class="button button-primary" id="print-now" type="button">Print or save PDF</button><button class="icon-button" id="close-print" type="button" aria-label="Close print preview">×</button></div></div>
-    <div class="print-access-note"><span data-print-plan>Free · Includes a ChoreChartEasy watermark</span> <a href="/pricing" data-print-upgrade>Remove watermark with Plus</a></div>
+    <div class="print-access-note">
+      <div class="print-offer-copy">
+        <p class="print-offer-plan"><span data-print-plan>Free · Includes a ChoreChartEasy watermark</span></p>
+        <p class="print-offer-detail" data-print-upgrade>This preview is the page you will print or save. On the free plan, a light ChoreChartEasy · FREE mark stays on it. Plus is $2.99 per month and removes that mark from prints and PDFs. You can still print now without Plus.</p>
+      </div>
+      <a class="button button-secondary button-small" href="/pricing" data-print-upgrade data-track="print_preview_plus">See Plus, $2.99/month</a>
+    </div>
     <div class="dialog-body">
       <article class="print-sheet" id="print-sheet" data-paper="letter"><div class="print-watermark" aria-hidden="true"><span>ChoreChartEasy · FREE</span><span>ChoreChartEasy · FREE</span><span>ChoreChartEasy · FREE</span></div>
         <header class="print-head"><h2 id="print-title">My Weekly Chore Chart</h2></header>

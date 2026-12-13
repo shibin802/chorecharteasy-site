@@ -16,15 +16,18 @@
     draft_cleared: ["source"],
     starter_loaded: ["starter"],
     plan_ready: ["starter", "children_count"],
-    print_clicked: ["paper", "starter", "task_count"],
-    print_preview_opened: ["paper"],
+    print_clicked: ["paper", "starter", "task_count", "plan"],
+    print_preview_opened: ["paper", "plan"],
     afterprint_returned: ["paper"],
     randomize_chores: ["people_count", "chore_count"],
-    print_randomized_chores: [],
+    print_randomized_chores: ["plan"],
     randomizer_cleared: [],
     feedback_opened: [],
     feedback_submitted: ["kind"],
-    cookie_preference_updated: ["analytics"]
+    cookie_preference_updated: ["analytics"],
+    pricing_view: ["source"],
+    checkout_start: ["source"],
+    checkout_success: ["source"]
   };
 
   let analyticsLoaded = false;

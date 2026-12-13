@@ -96,16 +96,9 @@ class SeoContract(unittest.TestCase):
         self.assertEqual({"@id": "https://chorecharteasy.com/#website"}, by_type["WebApplication"].get("isPartOf"))
 
     def test_visible_faqs_are_machine_readable_on_guide_pages(self):
-        guides = (
-            "index.html",
-            "how-to-save-chore-chart-as-pdf.html",
-            "chores-for-3-year-olds.html",
-            "chores-for-5-year-olds.html",
-            "chore-chart-for-multiple-kids.html",
-            "morning-routine-chart-for-kids.html",
-        )
-        for name in guides:
-            page = parse_page(ROOT / name)
+        for _url, path in self.indexed_pages():
+            name = path.name
+            page = parse_page(path)
             nodes = schema_nodes(page)
             faq = next((node for node in nodes if node.get("@type") == "FAQPage"), None)
             self.assertIsNotNone(faq, name)

@@ -70,6 +70,13 @@ h3{font-size:1.28rem}
 .chore-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin:20px 0;padding:0;list-style:none}
 .chore-list li{position:relative;min-height:44px;padding:9px 10px 9px 34px;border-top:1px solid var(--line)}
 .chore-list li::before{content:"✓";position:absolute;left:8px;color:var(--teal);font-weight:700}
+.chart-preview{margin:22px 0 8px;padding:16px 16px 8px;border:1px solid var(--line-strong);background:#fff;overflow-x:auto}
+.chart-preview figcaption{margin:0 0 10px;color:var(--ink);font:700 1.02rem var(--display)}
+.article .chart-preview table{min-width:640px;margin:0}
+.article .chart-preview th,.article .chart-preview td{text-align:center}
+.article .chart-preview th:first-child{text-align:left;min-width:190px}
+.box{display:inline-block;width:16px;height:16px;border:1.5px solid var(--ink);border-radius:2px;vertical-align:middle}
+.preview-note{margin:8px 0 0;color:var(--muted);font-size:.92rem}
 .related{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
 .related a{display:block;padding:18px;border-top:3px solid var(--teal);background:#f3f0e7;color:var(--ink);font-weight:700;text-decoration:none}
 .related a:hover{text-decoration:underline}

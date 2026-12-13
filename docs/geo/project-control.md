@@ -1,5 +1,15 @@
 # GEO execution board
 
+## Status on 2026-12-13
+
+The September guide, homepage workflow corrections, and llms.txt product facts are in the branch that also expands the parent guides. Before that branch, the live PDF guide returned 404 and llms.txt still said no paid product was offered.
+
+Checked the same day: `https://www.chorecharteasy.com/` returns 301 to `https://chorecharteasy.com/` and keeps the path. Canonicals use the apex host. `http://www` makes one extra hop through `https://www` before the apex. This is not a second public copy of the site.
+
+Cloudflare prepends a managed robots.txt that disallows several AI crawlers, including Google-Extended and GoogleOther. Googlebot stays allowed. That overlay is not in this repository. Turning it off is a Cloudflare setting, separate from the site file.
+
+The sections below are the September 24 record. October 8 was an observation checkpoint, not a current schedule.
+
 Updated 2026-09-24. This board records the GEO workstream only. It does not replace deployment or billing configuration records.
 
 ## Objective and method
